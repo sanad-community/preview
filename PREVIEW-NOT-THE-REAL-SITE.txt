@@ -1,0 +1,1 @@
+Local preview built by ~/websites/sanad-member-directory/build-preview.py. Never publish this folder.
